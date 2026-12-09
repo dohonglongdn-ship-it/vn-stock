@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:14:56.549263",
+  "updatedAt": "2026-12-09T00:32:08.155940",
   "session": "morning",
   "alerts": {
     "ACV": {
@@ -31,7 +31,7 @@
         "pct_from_high": -10.9
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:52.727923"
+      "updatedAt": "2026-12-09T00:32:04.231612"
     },
     "PLX": {
       "ticker": "PLX",
@@ -62,7 +62,7 @@
         "pct_from_high": -19.8
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:53.273016"
+      "updatedAt": "2026-12-09T00:32:04.792052"
     },
     "VIX": {
       "ticker": "VIX",
@@ -93,7 +93,7 @@
         "pct_from_high": -10.1
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:53.816436"
+      "updatedAt": "2026-12-09T00:32:05.345334"
     },
     "PVS": {
       "ticker": "PVS",
@@ -124,7 +124,7 @@
         "pct_from_high": -12.1
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:54.364057"
+      "updatedAt": "2026-12-09T00:32:05.901657"
     },
     "NVL": {
       "ticker": "NVL",
@@ -158,7 +158,7 @@
         "pct_from_high": -30.7
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:54.908872"
+      "updatedAt": "2026-12-09T00:32:06.453446"
     },
     "FPT": {
       "ticker": "FPT",
@@ -189,7 +189,7 @@
         "pct_from_high": -4.5
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:55.457283"
+      "updatedAt": "2026-12-09T00:32:07.045865"
     },
     "PVT": {
       "ticker": "PVT",
@@ -220,7 +220,7 @@
         "pct_from_high": -14.8
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:56.001110"
+      "updatedAt": "2026-12-09T00:32:07.602101"
     },
     "OIL": {
       "ticker": "OIL",
@@ -251,7 +251,7 @@
         "pct_from_high": -18.9
       },
       "session": "morning",
-      "updatedAt": "2026-12-08T17:14:56.549224"
+      "updatedAt": "2026-12-09T00:32:08.155893"
     }
   }
 }
