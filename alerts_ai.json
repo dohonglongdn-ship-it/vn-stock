@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T12:41:38.989556",
-  "session": "evening",
+  "updatedAt": "2026-12-25T19:33:20.856170",
+  "session": "morning",
   "alerts": {
     "ACV": {
       "ticker": "ACV",
@@ -30,8 +30,8 @@
         "low52": 42.9,
         "pct_from_high": -10.9
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:35.094782"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:16.897604"
     },
     "PLX": {
       "ticker": "PLX",
@@ -61,8 +61,8 @@
         "low52": 36.8,
         "pct_from_high": -19.8
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:35.649537"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:17.464936"
     },
     "VIX": {
       "ticker": "VIX",
@@ -92,8 +92,8 @@
         "low52": 15.35,
         "pct_from_high": -10.1
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:36.204709"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:18.030035"
     },
     "PVS": {
       "ticker": "PVS",
@@ -123,8 +123,8 @@
         "low52": 36.2,
         "pct_from_high": -12.1
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:36.756426"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:18.606858"
     },
     "NVL": {
       "ticker": "NVL",
@@ -157,8 +157,8 @@
         "low52": 12.55,
         "pct_from_high": -30.7
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:37.309016"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:19.169598"
     },
     "FPT": {
       "ticker": "FPT",
@@ -188,8 +188,8 @@
         "low52": 69.05,
         "pct_from_high": -4.5
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:37.862431"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:19.742848"
     },
     "PVT": {
       "ticker": "PVT",
@@ -219,8 +219,8 @@
         "low52": 20.75,
         "pct_from_high": -14.8
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:38.431691"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:20.301443"
     },
     "OIL": {
       "ticker": "OIL",
@@ -250,8 +250,8 @@
         "low52": 14.1,
         "pct_from_high": -18.9
       },
-      "session": "evening",
-      "updatedAt": "2026-12-25T12:41:38.989511"
+      "session": "morning",
+      "updatedAt": "2026-12-25T19:33:20.856125"
     }
   }
 }
